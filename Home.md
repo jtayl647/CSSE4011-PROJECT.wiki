@@ -1,33 +1,23 @@
-# Table of Contents
-[Project Description](https://github.com/jtayl647/CSSE4011-PROJECT/wiki/Project-Description)
+**Group Name:** White-Trash
 
+**Members:** Jaimee Taylor and Lleyton Peterson
 
+## Project Description
+Our overall description.
 
-
-
-
-
-
-
-## Key Performance Indicators
-At least 5 Deliverables and Key Performance Indicators - how is the ’success’ of the project measured?
-
-## System Overview 
-(Hardware Architecture - block diagram of the system, Top-level flow chart of software implementation (mote and PC).
-
-## Sensor Integration 
-* What sensors are used? What type of data is required? How are the sensors integrated?
-
-## System Communication
-* e.g. What is the network topology or IoT protocols used? What protocols are used and how? What sort of data rate is required? You must also include a message protocol diagram.
-
-## Algorithms Schemes 
-* e.g. Machine learning approaches
-
-## DIKW Pyramid Abstraction
-Provide a scenario in which your system can operate. Consider what DIKW Pyramid layers that your system can contribute to. Link
-* Project Software/Hardware management. Develop a task allocation and timeline and use a novel way of visualising (e.g. Gantt or spiral chart)
-* List of Zephyr RTOS advanced libraries (e.g. nano-pb) or advanced kernel features (e.g. memory paging) used
-
+## Project Senario 
+A usage senario outlined.
 
 ## Equipment Required
+List of equipment to replicate the project.
+
+## Table of Contents
+1. [System Overview](https://github.com/jtayl647/CSSE4011-PROJECT/wiki/System-Overview)
+2. [Key Performance Indicators](https://github.com/jtayl647/CSSE4011-PROJECT/wiki/Key-Performance-Indicators)
+3. [Sensor Integration](https://github.com/jtayl647/CSSE4011-PROJECT/wiki/Sensor-Integration)
+4. [System Communication](https://github.com/jtayl647/CSSE4011-PROJECT/wiki/System-Communication)
+5. [Algorithms Schemes](https://github.com/jtayl647/CSSE4011-PROJECT/wiki/Algorithms-Schemes)
+6. [DIKW Pyramid Abstraction](https://github.com/jtayl647/CSSE4011-PROJECT/wiki/DIKW-Pyramid-Abstraction)
+
+
+

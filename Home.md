@@ -9,6 +9,7 @@ This project aims to produce a small-scale representation of an integrated irrig
 A usage senario outlined.
 
 **Data Muling**
+
 Mobile Node Configuration
 
 Before choosing to collect data from their node locations, via the base node, the user shall configure the mobile node to transmit an NUS Bluetooth data packet telling all, or singular nodes whether automated irrigation is desired. Within that data packet, configurable settings for the trigger moisture level and irrigation period for all or singular nodes shall also be present. 

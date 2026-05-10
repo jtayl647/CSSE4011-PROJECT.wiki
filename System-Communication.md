@@ -1,2 +1,64 @@
 ## System Communication
-* e.g. What is the network topology or IoT protocols used? What protocols are used and how? What sort of data rate is required? You must also include a message protocol diagram.
+
+### Network Topology
+
+The system uses a **data muling** topology. Sensor nodes have no direct connection to the base or internet — the farmer physically carries the mobile node between locations, acting as the network link.
+
+### Protocols
+
+| Link | Protocol | Purpose |
+|------|----------|---------|
+| Sensor <---> Mobile | BLE NUS | Sensor data collection and config delivery |
+| Mobile <---> Base | BLE NUS | Bulk transfer of all collected node data |
+| Base ---> Blockchain | Hyperledger Fabric SDK | Uploading sensor records to the ledger |
+| Dashboard <--- Blockchain | HTTP REST | Pulling stored records for display |
+
+### Data Rate
+
+Each sensor payload is small — node ID, moisture, humidity, temperature, pressure and a timestamp amounts to roughly 30–50 bytes per node. BLE NUS supports up to ~240 kbps in practice, making throughput a non-issue for this application.
+
+### Message Protocol
+
+**Sensor <---> Mobile**
+
+```mermaid
+sequenceDiagram
+    participant S as Sensor Node
+    participant M as Mobile Node
+
+    S->>M: BLE Advertisement (broadcasting)
+    M->>S: Connect
+    S->>M: Send readings (moisture, humidity, temp, pressure)
+    M->>S: Send config (threshold, pump mode) [if any]
+    M->>S: DATA ACK
+    M->>S: Disconnect
+```
+
+**Mobile <---> Base**
+
+```mermaid
+sequenceDiagram
+    participant M as Mobile Node
+    participant B as Base Node
+    participant BC as Blockchain
+
+    M->>B: Connect
+    M->>B: Send all stored node readings
+    B->>M: ACK
+    M->>B: Disconnect
+    B->>BC: Upload records via Fabric SDK
+```
+
+**Dashboard <--- Blockchain**
+
+```mermaid
+sequenceDiagram
+    participant D as Web Dashboard
+    participant BC as Blockchain
+
+    loop Every interval
+        D->>BC: HTTP Request (query sensor records)
+        BC->>D: Return stored readings
+        D->>D: Update charts and irrigation recommendations
+    end
+```

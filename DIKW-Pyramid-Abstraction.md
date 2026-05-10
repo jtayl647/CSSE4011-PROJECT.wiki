@@ -1,4 +1,3 @@
-## DIKW Pyramid with Scenario
 Scenario: A farmer has 4 sensor nodes placed in different paddocks (A–D). It is summer and rainfall has been low.
 
 | Layer | What the system does | Example |

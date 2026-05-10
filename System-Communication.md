@@ -32,19 +32,23 @@ sequenceDiagram
     M->>S: Disconnect
 ```
 
-**Mobile <---> Base**
+**Base <---> Mobile**
 
 ```mermaid
 sequenceDiagram
-    participant M as Mobile Node
+    participant U as User
     participant B as Base Node
+    participant M as Mobile Node
     participant BC as Blockchain
 
     M->>B: Connect
-    M->>B: Send all stored node readings
-    B->>M: ACK
-    M->>B: Disconnect
-    B->>BC: Upload records via Fabric SDK
+    B->>M: Send all stored node readings
+    B->>BC: Upload readings to blockchain
+    loop While in range
+        U->>B: Enter config via shell
+        B->>M: Push config to mobile
+    end
+    M->>B: Disconnect (out of range)
 ```
 
 **Dashboard <--- Blockchain**

@@ -46,6 +46,7 @@ List of equipment to replicate the project.
 4. [System Communication](https://github.com/jtayl647/CSSE4011-PROJECT/wiki/System-Communication)
 5. [Algorithms Schemes](https://github.com/jtayl647/CSSE4011-PROJECT/wiki/Algorithms-Schemes)
 6. [DIKW Pyramid Abstraction](https://github.com/jtayl647/CSSE4011-PROJECT/wiki/DIKW-Pyramid-Abstraction)
+7. [Actuator Integration](https://github.com/jtayl647/CSSE4011-PROJECT/wiki/Actuator-Integration)
 
 
 

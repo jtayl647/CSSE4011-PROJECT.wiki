@@ -1,3 +1,15 @@
+## Components
+**Sensor Node —** Collects soil moisture, temperature, humidity and pressure readings at each paddock location and controls the irrigation pump.
+
+**Mobile Node —** Carried by the farmer to mule configuration and sensor data between the sensor nodes and the base.
+
+**Base Node —** Receives collected data from the mobile node and uploads it to the blockchain.
+
+**Blockchain —** Stores all sensor data securely using Hyperledger Fabric.
+
+**Web Dashboard —** Pulls data from the blockchain and displays readings and irrigation recommendations to the farmer.
+
+## Block Diagrams
 **Overview Block Diagram**
 
 This block diagram describes the system. **Note:** more sensors can be added. 

@@ -1,4 +1,3 @@
-## Key Performance Indicators
 **Hardware**
 
 1)	Produce interpretable readings from all ADC measurements collected by humidity, soil moisture and, __INSERT OTHER MEASUREMENT HERE__,  sensors in zephyr environment

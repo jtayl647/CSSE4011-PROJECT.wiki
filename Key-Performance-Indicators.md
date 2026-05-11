@@ -1,19 +1,19 @@
 **Hardware**
 
-1)	Produce interpretable readings from all ADC measurements collected by humidity, soil moisture and, __INSERT OTHER MEASUREMENT HERE__,  sensors in zephyr environment
+1)	Produce interpretable readings from humidity, soil moisture and barometric pressure sensors within a Zephyr environment, utilising I2C communication with a BME280 sensor for temperature, humidity and pressure, and ADC sampling for soil moisture content. Raw sensor values shall be converted into human-readable units (%, °C, hPa) before transmission.
 
-2)	Successfully implement dual Bluetooth transmitter/receiver functionality for all three sensor nodes, the mobile node and the base node
+2)	Successfully implement dual Bluetooth central and peripheral functionality on the mobile node, enabling it to act as a central when connecting to sensor nodes during data muling, and as a peripheral when connecting to the base node for data offload and configuration retrieval. Each sensor node shall operate as a BLE peripheral, and the base node as a BLE central.
 
-3)	Successfully read from and write to files stored in flash memory of the mobile node for each respective sensor node using a “little file system” architecture provided by zephyr
+3)	Successfully read from and write to files stored in the internal flash memory of the mobile node using the LittleFS file system provided by Zephyr. A separate file shall be maintained per sensor node, storing the most recently collected sensor readings, to be read back and offloaded upon connection to the base node.
 
-4)	Successfully implement a state machine for each sensor node which dictates whether it is in an “automatic irrigation” state, in which irrigation is triggered when soil moisture content below a certain threshold is detected, or whether it is the “data collection only” state, where no autonomous irrigation is enabled
+4)	Successfully implement a state machine on each sensor node that governs two operating modes: an automatic irrigation state, in which the pump is triggered autonomously when soil moisture content falls below a user-configured threshold for a configurable duration, and a data collection only state, in which no autonomous irrigation is performed. State transitions shall be driven by configuration packets received from the mobile node.
 
 **Software**
 
-1)	Successfully launch a locally hosted blockchain network on the docker desktop app, hosted on the PC connected to the base node of the system
+1)	Successfully launch a locally hosted Hyperledger Fabric v2.5 blockchain network using Docker Desktop on the PC connected to the base node, with a deployed chaincode capable of accepting and storing sensor data transactions.
 
-2)	Successfully write packets to the blockchain from the PC containing time, sensor node number and sensor data, having received that information from the base node. 
+2)	Successfully write transactions to the blockchain from the PC, triggered upon receiving sensor data from the base node over USB serial. Each transaction shall contain a timestamp, sensor node identifier, soil moisture content, air humidity, temperature and barometric pressure readings.
 
-3)	Locally host a web dashboard, which is able to display soil moisture content, temperature, __INSERT OTHER MEASUREMENT HERE__, over time in order for the user to visualise fluctuations in the state of their crops
+3)	Locally host a web dashboard capable of displaying soil moisture content, air humidity, temperature and barometric pressure over time for each sensor node, allowing the user to visualise fluctuations across different areas of their farm. The dashboard shall also provide an irrigation recommendation based on current moisture readings relative to configured thresholds.
 
-4)	Successfully read data packets from the blockchain to the web dashboard
+4)	Successfully query data packets from the Hyperledger Fabric blockchain to the web dashboard at regular polling intervals, ensuring displayed data reflects the most recently submitted sensor readings without requiring a manual page refresh.

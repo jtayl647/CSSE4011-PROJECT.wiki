@@ -47,7 +47,7 @@ List of equipment to replicate the project.
 5. [Algorithms Schemes](https://github.com/jtayl647/CSSE4011-PROJECT/wiki/Algorithms-Schemes)
 6. [DIKW Pyramid Abstraction](https://github.com/jtayl647/CSSE4011-PROJECT/wiki/DIKW-Pyramid-Abstraction)
 7. [Actuator Integration](https://github.com/jtayl647/CSSE4011-PROJECT/wiki/Actuator-Integration)
-8. [Roles and Responsibilities](https://github.com/jtayl647/CSSE4011-PROJECT/wiki/Member-Roles-and-GANTT-Chart)
+8. [Member Roles and GANTT Chart](https://github.com/jtayl647/CSSE4011-PROJECT/wiki/Member-Roles-and-GANTT-Chart)
 9. [Zephyr RTOS Advanced Libraries or Advanced Kernel Features](https://github.com/jtayl647/CSSE4011-PROJECT/wiki/Zephyr-RTOS-Advanced-Libraries-or-Advanced-Kernel-Features)
 
 

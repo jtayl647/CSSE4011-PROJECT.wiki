@@ -12,27 +12,27 @@ A usage senario outlined.
 
 Mobile Node Configuration
 
-Before choosing to collect data from their node locations, via the base node, the user shall configure the mobile node to transmit an NUS Bluetooth data packet telling all, or singular nodes whether automated irrigation is desired. Within that data packet, configurable settings for the trigger moisture level and irrigation period for all or singular nodes shall also be present. 
+Before the user sets out to collect data from their node locations, the user shall configure the automation settings for each sensor node via the base node. Through the web dashboard, the user shall specify whether automated irrigation is desired, the trigger moisture level, and the irrigation period for all or individual nodes. Upon the mobile node connecting to the base, these configuration settings shall be transmitted to the mobile node as an NUS Bluetooth data packet, to be stored in memory ready for delivery.
 
 Mobile - Sensor Muling Transactions
 
-Upon travelling to a particular node, once in acceptable broadcasting range for NUS Bluetooth, the mobile node carried by the user, and the sensor node shall begin communicating information to each other. The mobile node shall communicate its automation packet to the sensor node, configuring the node’s automation settings. The sensor node shall convey to the mobile node soil moisture and air humidity readings for that instant in time. Upon receiving that information, the mobile node shall store the readings in memory for that particular node. 
+Upon travelling to a particular node, once in acceptable broadcasting range for NUS Bluetooth, the mobile node carried by the user and the sensor node shall begin communicating with each other. The mobile node shall transmit the stored configuration packet to the sensor node, applying the automation settings configured at the base. The sensor node shall convey to the mobile node soil moisture and air humidity readings for that instant in time. Upon receiving that information, the mobile node shall store the readings in memory for that particular node.
 
 Mobile – Base Transactions
 
-Upon returning to the central base node, once a buetooth NUS connection is formed between the base and mobile node, the stored information from memory for each sensor node is immediately broadcast from the mobile to the base. Upon receiving the information from the mobile, the base node then uploads the information for each sensor node to the blockchain for secure data storage. 
+Upon returning to the central base node, once a Bluetooth NUS connection is formed between the base and mobile node, the stored sensor readings from memory for each node are immediately broadcast from the mobile to the base. Simultaneously, the base transmits any updated configuration settings to the mobile node, ready for the next muling trip. Upon receiving the sensor data from the mobile, the base node uploads the information for each sensor node to the blockchain for secure data storage.
 
 **Irrigation Automation**
 
 Pump Automation
 
-A pump shall be attached to each sensor node. Via the configurable settings, if in automation mode, the user will firstly be able to communicate at what point, based on the moisture content of the soil, should the pump automatically turn on. Furthermore, the user will also be able to specify how long they want the pump to be able to run for.
+A pump shall be attached to each sensor node. Via the configurable settings sent from the base, if in automation mode, the sensor node will activate the pump when the measured soil moisture content falls below the user-specified trigger level. The pump shall run for the configured irrigation period before automatically switching off.
 
 **Data Interpretation**
 
 Web Dashboard
 
-Accompanying the hardware elements of the design, the project will also include a web dashboard. At regular intervals, the web dashboard shall request data from the blockchain pertaining to each sensor node. Based upon the received data, the web dashboard shall be able to describe, in human readable figures, the moisture content and humidity readings for different areas of the user’s farm over recent history. Based upon the retrieved data, the web dashboard shall also be able to identify if the user should water their crops, and how much water is needed. This may be used by the user to inform their decisions regarding the automation of their irrigation system.
+Accompanying the hardware elements of the design, the project will also include a web dashboard. At regular intervals, the web dashboard shall request data from the blockchain pertaining to each sensor node. Based upon the received data, the web dashboard shall describe, in human-readable figures, the moisture content and humidity readings for different areas of the user's farm over recent history. The dashboard shall also indicate whether crops require watering and how much water may be needed, informing the user's decisions regarding automation configuration for their irrigation system. Configuration changes made through the dashboard shall be pushed to the base node, ready for delivery to sensor nodes on the next mobile visit.
 
 
 

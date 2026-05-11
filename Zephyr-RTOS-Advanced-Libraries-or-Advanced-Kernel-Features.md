@@ -1,5 +1,3 @@
-## Zephyr RTOS Advanced Libraries and Kernel Features
-
 The following Zephyr RTOS advanced libraries and kernel features are used across the sensor, mobile and base nodes.
 
 | Feature | Config/API | Use in Project |

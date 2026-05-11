@@ -49,6 +49,7 @@ List of equipment to replicate the project.
 7. [Actuator Integration](https://github.com/jtayl647/CSSE4011-PROJECT/wiki/Actuator-Integration)
 8. [Roles and Responsibilities](https://github.com/jtayl647/CSSE4011-PROJECT/wiki/Member-Roles)
 9. [Zephyr RTOS Advanced Libraries or Advanced Kernel Features](https://github.com/jtayl647/CSSE4011-PROJECT/wiki/Zephyr-RTOS-Advanced-Libraries-or-Advanced-Kernel-Features)
+10. [GANTT Chart](https://github.com/jtayl647/CSSE4011-PROJECT/wiki/GANTT-Chart)
 
 
 

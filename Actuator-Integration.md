@@ -1,5 +1,5 @@
 ## Actuator List
-* Pump - to be confirmed
+* Pump - Micro Submersible Mini Water Pump DC 3V-5V
 * RGB - XIAO nRF52840 Onboard
 
 ## Triggered/Used

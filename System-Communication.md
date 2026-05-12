@@ -27,7 +27,7 @@ sequenceDiagram
     S->>M: BLE Advertisement (broadcasting)
     M->>S: Connect
     S->>M: Send readings (moisture, humidity, temp, pressure)
-    M->>S: Send config (threshold, pump mode) [if any]
+    M->>S: Send config (threshold, pump mode, ect.) 
     M->>S: DATA ACK
     M->>S: Disconnect
 ```
@@ -42,7 +42,7 @@ sequenceDiagram
     participant BC as Blockchain
 
     M->>B: Connect
-    B->>M: Send all stored node readings
+    M->>B: Send all stored node readings
     B->>BC: Upload readings to blockchain
     loop While in range
         U->>B: Enter config via shell

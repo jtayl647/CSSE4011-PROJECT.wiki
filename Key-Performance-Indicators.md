@@ -1,6 +1,6 @@
 **Hardware**
 
-1)	Produce interpretable readings from humidity, soil moisture and barometric pressure sensors within a Zephyr environment, utilising I2C communication with a BME280 sensor for temperature, humidity and pressure, and ADC sampling for soil moisture content. Raw sensor values shall be converted into human-readable units (%, °C, hPa) before transmission.
+1)	Produce interpretable readings from humidity, soil moisture and barometric pressure sensors within a Zephyr environment, utilising communication with a sensor for temperature, humidity and pressure, and soil moisture content. Raw sensor values shall be converted into human-readable units (%, °C, hPa) before transmission.
 
 2)	Successfully implement dual Bluetooth central and peripheral functionality on the mobile node, enabling it to act as a central when connecting to sensor nodes during data muling, and as a peripheral when connecting to the base node for data offload and configuration retrieval. Each sensor node shall operate as a BLE peripheral, and the base node as a BLE central.
 

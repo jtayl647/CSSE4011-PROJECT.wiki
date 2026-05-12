@@ -4,7 +4,7 @@
 
 2)	Successfully implement dual Bluetooth central and peripheral functionality on the mobile node, enabling it to act as a central when connecting to sensor nodes during data muling, and as a peripheral when connecting to the base node for data offload and configuration retrieval. Each sensor node shall operate as a BLE peripheral, and the base node as a BLE central.
 
-3)	Successfully read from and write to files stored in the internal flash memory of the mobile node using the LittleFS file system provided by Zephyr. A separate file shall be maintained per sensor node, storing the most recently collected sensor readings, to be read back and offloaded upon connection to the base node.
+3)	Successfully read from and write to files stored in the internal flash memory of the mobile and sensor nodes using the LittleFS file system provided by Zephyr. On the mobile node, a separate file shall be maintained per sensor node, storing the most recently collected sensor readings, to be read back and offloaded upon connection to the base node.
 
 4)	Successfully implement a state machine on each sensor node that governs two operating modes: an automatic irrigation state, in which the pump is triggered autonomously when soil moisture content falls below a user-configured threshold for a configurable duration, and a data collection only state, in which no autonomous irrigation is performed. State transitions shall be driven by configuration packets received from the mobile node.
 

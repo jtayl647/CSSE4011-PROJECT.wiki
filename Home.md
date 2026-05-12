@@ -40,7 +40,7 @@ Accompanying the hardware elements of the design, the project will also include 
 List of equipment to replicate the project.
 
 ## Table of Contents
-1. [System Overview](https://github.com/jtayl647/CSSE4011-PROJECT/wiki/System-Overview)
+1. [System Overview and Block Diagrams](https://github.com/jtayl647/CSSE4011-PROJECT/wiki/System-Overview-(Block-Diagrams))
 2. [Key Performance Indicators](https://github.com/jtayl647/CSSE4011-PROJECT/wiki/Key-Performance-Indicators)
 3. [Sensor Integration](https://github.com/jtayl647/CSSE4011-PROJECT/wiki/Sensor-Integration)
 4. [System Communication](https://github.com/jtayl647/CSSE4011-PROJECT/wiki/System-Communication)

@@ -1,4 +1,5 @@
 1) Support up 3 sensor node locations (i.e. 3 blocks on a farm) outside of cellular reception.
+
 **Achievement Details**
 Up to three Sensor Nodes can be introduced to the system. The system dynamically allows for less than that number of nodes being added to the system as well. Doing so simply results in the user gathering smaller amounts of useful information with respect to their property
 
@@ -32,6 +33,7 @@ In order to prove this, the true time on a phone was recorded when a sensor was 
 
 
 5) Have accuracy in temperature measured from each node to be within +- 2 degrees Celsius of the known temperature of current location.
+
 **Achievement Details**
 Temperature ratings within the relevant range were achieved
 

@@ -1,9 +1,5 @@
-1) Occupy 70% or less of the flash memory on the XIAOnrf52840 MCU's utilised for the sensor nodes distributed over a property.
-
-2) Occupy 90% or less of the flash memory on the XIAOnrf52840 MCU's utilised for the mobile node in transit.
-
-3) Occupy 80% or less of the flash memory on the XIAOnrf52840 MCU's utilised for the base node.
-
-4) Soil moisture and barometric pressure sensor readings shall be accurate to within +5% or -5% of a known reference value, and temperature readings shall be accurate to within +2°C or -2°C, verified against a calibrated reference.
-
-5) Ensure that less than 2000 Bytes of data is contained in a given data packet sent from mobile node to base node after completing a full data muling rotation through all available sensor nodes.
+1) Support up 3 node locations (i.e. 3 blocks on a farm) outside of cellular reception.
+2) Store up to 3 reading instances during a given day on a sensor node.
+3) Store 2 days worth of past information on a sensor node and mobile node. 
+4) After collection of present and past data from a sensor node, be able to delineate, to within +- 1min of accuracy, the time of day that the measurement was taken.
+5) Have accuracy in temperature measured from each node to be within +- 2 degrees Celsius of the known temperature of current location.

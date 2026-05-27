@@ -1,9 +1,9 @@
 **Sensor List**
 
 Sensors will be located at each node and will include:
-* Temperature - to be confirmed
-* Humidity - to be confirmed
-* Pressure - to be confirmed
+* Temperature
+* Humidity
+* Pressure
 * Soil Moisture - [here](https://www.sparkfun.com/sparkfun-soil-moisture-sensor.html)
 
 

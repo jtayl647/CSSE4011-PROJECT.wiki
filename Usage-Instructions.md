@@ -1,6 +1,6 @@
 **System Configuration**
 
-1) Flash a chosen Xia-nrf52840 with the built .uf2 file from CSSE4011-PROJECT/base-node/build/zephyr/zephyr.uf2
+1) Flash a chosen Xiao-nrf52840 with the built .uf2 file from CSSE4011-PROJECT/base-node/build/zephyr/zephyr.uf2
 
 2) Launch the block chain for storage of data. For explicit instructions, please refer to fabric/USAGE.txt
 
@@ -39,7 +39,7 @@ E.g: "B8 75 G6 3S K9 A7"
 
 4.5) To view the full list of configured Sensor Nodes within the system, use the command "sensor list"
 
-5) Deploy up to 3 Sensor Nodes by flashing each desired Xiao-nrf52840 with the built .uf2 file present in CSSE4011-PROJECT/sensor_node/build/zephyr/zephyr.uf2
+5) After building for Xiao-nrf52840 in CSSE4011-PROJECT/sensor_node, deploy up to 3 Sensor Nodes by flashing the built .uf2 file present in CSSE4011-PROJECT/sensor_node/build/zephyr/zephyr.uf2
 
 5.1) Place each Sensor Node in the desired location, attached to a USB-C power source port
 

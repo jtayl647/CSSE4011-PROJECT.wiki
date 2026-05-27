@@ -54,5 +54,6 @@ Accompanying the hardware elements of the design, the project will also include 
 7. [Actuator Integration](https://github.com/jtayl647/CSSE4011-PROJECT/wiki/Actuator-Integration)
 8. [Member Roles and GANTT Chart](https://github.com/jtayl647/CSSE4011-PROJECT/wiki/Member-Roles-and-GANTT-Chart)
 9. [Zephyr RTOS Advanced Libraries or Advanced Kernel Features](https://github.com/jtayl647/CSSE4011-PROJECT/wiki/Zephyr-RTOS-Advanced-Libraries-or-Advanced-Kernel-Features)
+10. [Usage Instructions](https://github.com/jtayl647/CSSE4011-PROJECT/wiki/Usage-Instructions)
 
 

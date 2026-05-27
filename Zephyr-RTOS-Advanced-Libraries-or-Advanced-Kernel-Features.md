@@ -3,7 +3,7 @@ The following Zephyr RTOS advanced libraries and kernel features are used across
 | Feature | Config/API | Use in Project |
 | --- | --- | --- |
 | **BLE NUS** | `CONFIG_BT_ZEPHYR_NUS` | Primary data transport between all nodes. Sensor sends readings, mobile sends config, base offloads data |
-| **GATT Client** | `CONFIG_BT_GATT_CLIENT` | Mobile discovers NUS handles on sensor node after connecting, enabling subscriptions and config writes |
+| **GATT Client** | `CONFIG_BT_GATT_CLIENT` | Mobile discovers NUS handles on Sensor Node after connecting, enabling subscriptions and Sensor Node config writes |
 | **ATT MTU Negotiation** | `bt_gatt_exchange_mtu()` | Increases BLE payload limit from 20 to 247 bytes so full packets send in one operation |
 | **Delayable Work Queue** | `k_work_delayable` | Defers BLE scan retry on mobile and re-advertisement on sensor after disconnection |
 | **LittleFS** | `CONFIG_FILE_SYSTEM_LITTLEFS` | Mobile stores sensor readings per node in flash, persisting them between muling visits until offloaded to base |

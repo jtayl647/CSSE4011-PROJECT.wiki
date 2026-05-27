@@ -18,4 +18,4 @@ Sensors will be located at each node and will include:
 
 **Integration**
 
-All readings are stored in memory on the sensor node and passed to the mobile node during a mule visit.
+All readings collected readings from the Sensor Nodes are stored in flash memory on the mobile node. Flash memory storage can also be enabled for Sensor Nodes.

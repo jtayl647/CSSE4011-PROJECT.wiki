@@ -27,7 +27,7 @@ sequenceDiagram
     S->>M: BLE Advertisement (broadcasting)
     M->>S: Connect
     S->>M: Send readings (soil moisture, humidity, temp, pressure)
-    M->>S: Send config (soil moisture trigger, irrigatio mode, ect.) 
+    M->>S: Send config (soil moisture trigger, irrigation mode, ect.) 
     M->>S: DATA ACK
     M->>S: Disconnect
 ```

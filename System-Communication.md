@@ -26,8 +26,8 @@ sequenceDiagram
 
     S->>M: BLE Advertisement (broadcasting)
     M->>S: Connect
-    S->>M: Send readings (moisture, humidity, temp, pressure)
-    M->>S: Send config (threshold, pump mode, ect.) 
+    S->>M: Send readings (soil moisture, humidity, temp, pressure)
+    M->>S: Send config (soil moisture trigger, irrigatio mode, ect.) 
     M->>S: DATA ACK
     M->>S: Disconnect
 ```
@@ -38,12 +38,14 @@ sequenceDiagram
 sequenceDiagram
     participant U as User
     participant B as Base Node
+    participant PC as Computer
     participant M as Mobile Node
     participant BC as Blockchain
 
     M->>B: Connect
-    M->>B: Send all stored node readings
-    B->>BC: Upload readings to blockchain
+    M->>B: Send all stored Sensor Node readings from file system
+    B->>PC: Create and send JSON string of information for all Sensor Nodes to serial port
+    PC->>BC: Read from serial port, construct block from JSON information and post to blockchain
     loop While in range
         U->>B: Enter config via shell
         B->>M: Push config to mobile

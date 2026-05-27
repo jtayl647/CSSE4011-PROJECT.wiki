@@ -1,6 +1,6 @@
 ### Network Topology
 
-The system uses a **data muling** topology. Sensor nodes have no direct connection to the base or internet — the farmer physically carries the mobile node between locations, acting as the network link.
+The system uses a **data muling** topology. Sensor nodes have no direct connection to the base or internet — the farmer, or some other vehicle, physically carries the mobile node between locations, acting as the network link.
 
 ### Protocols
 

@@ -1,6 +1,6 @@
 **System Configuration**
 
-1) Flash a chosen Xia-nrf52840 with the built .uf2 file from CSSE4011-PROJECT/base-node/build
+1) Flash a chosen Xia-nrf52840 with the built .uf2 file from CSSE4011-PROJECT/base-node/build/zephyr/zephyr.uf2
 
 2) Launch the block chain for storage of data. For explicit instructions, please refer to fabric/USAGE.txt
 
@@ -17,7 +17,7 @@
 4.2.2) type: either "1" or "0" for whether this node is currently actively contributing data to the system, or passively collecting data, and not intended for use
 
 4.2.3) MAC address: In little endian format, add the MAC address in 8-bit hexadecimal partitions, with spaces in between each partition. 
-E.g: "B8 75 G6 3S K9"
+E.g: "B8 75 G6 3S K9 A7"
 
 4.3) To remove a Sensor Node from the system, use the command "sensor remove" with the following fields:
 
@@ -39,11 +39,11 @@ E.g: "B8 75 G6 3S K9"
 
 4.5) To view the full list of configured Sensor Nodes within the system, use the command "sensor list"
 
-5) Deploy up to 3 Sensor Nodes by flashing each desired Xiao-nrf52840 with the built .uf2 file present in CSSE4011-PROJECT/sensor_node/build
+5) Deploy up to 3 Sensor Nodes by flashing each desired Xiao-nrf52840 with the built .uf2 file present in CSSE4011-PROJECT/sensor_node/build/zephyr/zephyr.uf2
 
 5.1) Place each Sensor Node in the desired location, attached to a USB-C power source port
 
-6) Deploy a Mobile Node by flashing a desired Xiao-nrf52840 with the built .uf2 file present in CSSE4011-PROJECT/mobile_node/build
+6) Deploy a Mobile Node by flashing a desired Xiao-nrf52840 with the built .uf2 file present in CSSE4011-PROJECT/mobile_node/build/zephyr/zephyr.uf2
 
 6.1) Attach a computer with a serial terminal open on the COM port for the Mobile Node, in order to visualise transmission confirmation
 
